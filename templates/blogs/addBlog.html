@@ -1,0 +1,9 @@
+{%extends 'base.html%}
+{%block content%}
+<form action="" method="POST"> {%csrf_token%}
+    <input type="text" name="title" id="">
+    <input type="text" name="description" id="">
+    <input type="text" name="article" id="">
+    <input type="submit" name="submit">
+</form>
+{%endblock%}
